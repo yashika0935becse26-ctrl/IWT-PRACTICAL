@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Profile</title>
+
+<style>
+    /* Inheritance Example */
+    body {
+        font-family: Arial, sans-serif;
+        color: #333;
+        background-color: #f4f4f4;
+        margin: 20px;
+    }
+
+    /* Element Selector */
+    h1 {
+        color: navy;
+        text-align: center;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    /* Class Selector */
+    .info {
+        background-color: white;
+        padding: 15px;
+        border-radius: 8px;
+        margin-bottom: 15px;
+    }
+
+    /* ID Selector */
+    #student-name {
+        color: darkgreen;
+        font-size: 28px;
+    }
+
+    /* Attribute Selector */
+    input[type="text"] {
+        border: 2px solid #3498db;
+        padding: 5px;
+        width: 200px;
+    }
+
+    /* Combined Selector */
+    .info p {
+        color: #555;
+        line-height: 1.6;
+    }
+
+    /* Specificity Demonstration */
+    p {
+        color: blue;              /* Lowest specificity */
+    }
+
+    .highlight {
+        color: orange;            /* Higher specificity */
+    }
+
+    #special {
+        color: red;               /* Highest specificity */
+    }
+
+    .card {
+        border: 2px solid #ccc;
+        padding: 15px;
+        background: white;
+        border-radius: 10px;
+        max-width: 500px;
+        margin: auto;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <h1>Student Profile</h1>
+
+    <!-- ID Selector Example -->
+    <h2 id="student-name">YASHIKA</h2>
+
+    <!-- Class Selector Example -->
+    <div class="info">
+        <p><strong>Course:</strong> Engineering</p>
+        <p><strong>Roll Number:</strong>2025001</p>
+        <p><strong>Email:</strong>yashi@email.com</p>
+    </div>
+
+    <h3>Skills</h3>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+    <!-- Attribute Selector Example -->
+    <h3>Update Profile</h3>
+    <form>
+        <label>Student Name:</label><br>
+        <input type="text" placeholder="Enter your name"><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+
+    <h3>CSS Specificity Demo</h3>
+
+    <p>This paragraph is affected by the element selector (blue).</p>
+
+    <p class="highlight">
+        This paragraph is affected by the class selector (orange).
+    </p>
+
+    <p id="special" class="highlight">
+        This paragraph has both class and ID selectors, but ID wins due to higher specificity (red).
+    </p>
+
+</div>
+
+</body>
+</html>

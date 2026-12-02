@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Form with Validation</title>
+</head>
+<body>
+
+<!-- Email Form with Validation -->
+
+<form id="emailForm" action="/submit" method="post" novalidate>
+    <label for="email">Email Address:</label>
+    
+    <input type="email" id="email" name="email" 
+           placeholder="Enter your email"
+           required
+           pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+           autocomplete="email">
+    <div class="error" id="errorMsg"></div>
+
+    <input type="submit" value="Submit">
+</form>
+
+
+
+</body>
+</html>
